@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessView - Role Based Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container" id="loginPage">
+        <div class="login-box">
+            <h1>AccessView</h1>
+            <p class="subtitle">Role-Based User Management System</p>
+
+            <form onsubmit="loginUser(event)">
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="password"
+                    placeholder="Enter your password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="errorMessage"></p>
+
+            <div class="demo-accounts">
+                <h3>Demo Login Credentials</h3>
+                <p><b>Admin:</b> admin@accessview.com</p>
+                <p><b>Password:</b> Admin@123</p>
+                <hr>
+                <p><b>User:</b> user@accessview.com</p>
+                <p><b>Password:</b> User@123</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-container" id="dashboardPage"
+        style="display:none;">
+
+        <header>
+            <div>
+                <h1>AccessView</h1>
+                <p id="welcomeMessage"></p>
+            </div>
+            <button class="logout-btn" onclick="logoutUser()">
+                Logout
+            </button>
+        </header>
+
+        <main>
+            <h2 id="dashboardTitle"></h2>
+            <p id="roleDescription"></p>
+
+            <div class="dashboard-grid" id="dashboardContent">
+            </div>
+        </main>
+
+        <footer>
+            AccessView - Role-Based UI Application
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
